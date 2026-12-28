@@ -25,7 +25,7 @@ const owner = location.search.match(/owner=(.+)&*/)?.[1] || appInsightsUserName;
  *  Stamp list based on Jellyneo item database
  *  (https://items.jellyneo.net/)
  *
- *  Stamp album data last updated 28th of December, 2026
+ *  Stamp album data last updated 27th of December, 2026
  *
  ****************************************************************************************/
 
